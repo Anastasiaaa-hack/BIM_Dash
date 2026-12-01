@@ -1,0 +1,7 @@
+dash>=2.14
+pandas
+numpy
+scikit-learn
+plotly
+networkx>=3.0
+openpyxl
